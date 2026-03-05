@@ -1,0 +1,40 @@
+Completed: ngspice -b -r /home/julian/cad/simulations/RC-circuit.raw /home/julian/cad/simulations/RC-circuit.spice
+data:
+
+Note: No compatibility mode selected!
+
+
+Circuit: ** sch_path: /home/julian/hp130-asic-design/tutorials-xschem/rc-circuit.sch
+
+binary raw file "/home/julian/cad/simulations/RC-circuit.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 4  
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vout                                         0
+vin                                          0
+vin#branch                                   0
+
+
+No. of Data Rows : 169
+
+Total analysis time (seconds) = 0.000605855
+
+Total elapsed time (seconds) = 0.033 
+
+Total DRAM available = 7777.199 MB.
+DRAM currently available = 5967.039 MB.
+Maximum ngspice program size =   23.238 MB.
+Current ngspice program size =   13.000 MB.
+
+Shared ngspice pages =   10.875 MB.
+Text (code) pages =    5.852 MB.
+Stack = 0 bytes.
+Library pages =    2.242 MB.
+

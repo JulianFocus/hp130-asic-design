@@ -1,0 +1,11 @@
+**/__pycache__/
+circuits/__pycache__/
+extra_pacakges/decida_modified/__pycache__/
+tests/__pycache__/
+*.py[cod]
+*$py.class
+tests/netlists/
+tests/results
+netlists/
+results/
+EA_results/results_{EA.circuit_inst.circuit_name}.csv
